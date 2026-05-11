@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Read",
+      "Edit",
+      "Bash(find:*)",
+      "Bash(grep:*)",
+      "Bash(grep -r:*)",
+      "Bash(grep -rn:*)",
+      "Bash(cat:*)",
+      "Bash(head:*)",
+      "Bash(tail:*)",
+      "Bash(wc:*)",
+      "Bash(ls:*)",
+      "Bash(tree:*)",
+      "Bash(pwd)",
+      "Bash(echo:*)",
+      "Bash(mkdir:*)",
+      "Bash(sort:*)",
+      "Bash(sed -n:*)",
+      "Bash(git status:*)",
+      "Bash(git log:*)",
+      "Bash(git diff:*)",
+      "Bash(git branch:*)",
+      "Bash(git show:*)",
+      "Bash(git stash list)",
+      "Bash(dotnet build:*)",
+      "Bash(dotnet test:*)"
+    ],
+    "ask": [
+      "WebSearch",
+      "WebFetch",
+      "Bash(curl *)",
+      "Bash(rm *)",
+      "Bash(rm -r *)",
+      "Bash(rm -rf *)",
+      "Bash(rmdir *)",
+      "Bash(unlink *)",
+      "Bash(git rm *)",
+      "Bash(git clean *)",
+      "Read(./ProjectSettings/ProjectSettings.asset)"
+    ],
+    "deny": [
+      "Edit(./**/*.meta)",
+      "Write(./**/*.meta)",
+      "Bash(powershell *)",
+      "Bash(pwsh *)",
+      "Bash(powershell.exe *)",
+      "Bash(pwsh.exe *)",
+      "Bash(wget *)",
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./secrets/**)",
+      "Read(./**/Editor/**/keystore*)",
+      "Read(./**/Editor/**/signing*)",
+      "Read(./**/*.keystore)",
+      "Read(./**/*.jks)"
+    ]
+  },
+  "env": {
+    "UNITY_VERSION": "6000.3.14f1",
+    "UNITY_RENDER_PIPELINE": "URP",
+    "UNITY_TARGET_PLATFORMS": "PC,Mobile"
+  },
+  "includeCoAuthoredBy": true,
+  "language": "korean",
+  "sandbox": {
+    "enabled": true,
+    "autoAllowBashIfSandboxed": true,
+    "excludedCommands": [
+      "dotnet build *",
+      "dotnet test *",
+      "git *"
+    ],
+    "filesystem": {
+      "allowWrite": [
+        "./Assets/**",
+        "./Packages/**",
+        "/tmp"
+      ],
+      "denyWrite": [
+        "./Library/**",
+        "./Logs/**",
+        "./Temp/**",
+        "./obj/**",
+        "./ProjectSettings/**",
+        "./**/*.meta"
+      ],
+      "denyRead": [
+        "~/.ssh/**",
+        "~/.aws/**",
+        "~/.gnupg/**"
+      ]
+    },
+    "network": {
+      "allowedDomains": [
+        "github.com",
+        "*.githubusercontent.com",
+        "packages.unity.com",
+        "download.unity3d.com",
+        "registry.npmjs.org"
+      ]
+    }
+  }
+}
