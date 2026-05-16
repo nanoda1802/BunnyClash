@@ -1,0 +1,25 @@
+{"type":"session_start","time":"14:44:12"}
+{"time":"14:44:32","level":"info","type":"AlphaHit","instance":"Duo","msg":"Duo 클릭됐습니다.","frame":1114}
+{"time":"14:44:32","level":"warn","type":"AlphaHit","instance":"Duo","msg":"Duo 클릭됐습니다.","frame":1114}
+{"time":"14:44:32","level":"error","type":"AlphaHit","instance":"Duo","msg":"Duo 클릭됐습니다.","frame":1114}
+{"time":"14:44:34","level":"info","type":"AlphaHit","instance":"BattleItem","msg":"BattleItem 클릭됐습니다.","frame":1212}
+{"time":"14:44:34","level":"warn","type":"AlphaHit","instance":"BattleItem","msg":"BattleItem 클릭됐습니다.","frame":1212}
+{"time":"14:44:34","level":"error","type":"AlphaHit","instance":"BattleItem","msg":"BattleItem 클릭됐습니다.","frame":1212}
+{"time":"14:44:35","level":"info","type":"AlphaHit","instance":"Character","msg":"Character 클릭됐습니다.","frame":1292}
+{"time":"14:44:35","level":"warn","type":"AlphaHit","instance":"Character","msg":"Character 클릭됐습니다.","frame":1292}
+{"time":"14:44:35","level":"error","type":"AlphaHit","instance":"Character","msg":"Character 클릭됐습니다.","frame":1292}
+{"time":"14:44:36","level":"info","type":"AlphaHit","instance":"Character","msg":"Character 클릭됐습니다.","frame":1345}
+{"time":"14:44:36","level":"warn","type":"AlphaHit","instance":"Character","msg":"Character 클릭됐습니다.","frame":1345}
+{"time":"14:44:36","level":"error","type":"AlphaHit","instance":"Character","msg":"Character 클릭됐습니다.","frame":1345}
+{"time":"14:44:36","level":"info","type":"AlphaHit","instance":"BattleRoyale","msg":"BattleRoyale 클릭됐습니다.","frame":1400}
+{"time":"14:44:36","level":"warn","type":"AlphaHit","instance":"BattleRoyale","msg":"BattleRoyale 클릭됐습니다.","frame":1400}
+{"time":"14:44:36","level":"error","type":"AlphaHit","instance":"BattleRoyale","msg":"BattleRoyale 클릭됐습니다.","frame":1400}
+{"time":"14:44:37","level":"info","type":"AlphaHit","instance":"Duo","msg":"Duo 클릭됐습니다.","frame":1456}
+{"time":"14:44:37","level":"warn","type":"AlphaHit","instance":"Duo","msg":"Duo 클릭됐습니다.","frame":1456}
+{"time":"14:44:37","level":"error","type":"AlphaHit","instance":"Duo","msg":"Duo 클릭됐습니다.","frame":1456}
+{"time":"14:44:38","level":"info","type":"AlphaHit","instance":"Duo","msg":"Duo 클릭됐습니다.","frame":1498}
+{"time":"14:44:38","level":"warn","type":"AlphaHit","instance":"Duo","msg":"Duo 클릭됐습니다.","frame":1498}
+{"time":"14:44:38","level":"error","type":"AlphaHit","instance":"Duo","msg":"Duo 클릭됐습니다.","frame":1498}
+{"time":"14:44:39","level":"info","type":"AlphaHit","instance":"BattleItem","msg":"BattleItem 클릭됐습니다.","frame":1544}
+{"time":"14:44:39","level":"warn","type":"AlphaHit","instance":"BattleItem","msg":"BattleItem 클릭됐습니다.","frame":1544}
+{"time":"14:44:39","level":"error","type":"AlphaHit","instance":"BattleItem","msg":"BattleItem 클릭됐습니다.","frame":1544}

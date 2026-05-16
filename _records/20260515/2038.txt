@@ -1,0 +1,5 @@
+<20:37:21 기록>
+
+Duo 클릭됐습니다. [INFO_AlphaHit(Duo)_20:38:06]
+Duo 클릭됐습니다. [WARN_AlphaHit(Duo)_20:38:06]
+Duo 클릭됐습니다. [ERROR_AlphaHit(Duo)_20:38:06]

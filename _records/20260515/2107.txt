@@ -1,0 +1,7 @@
+<21:07:05 기록>
+
+Duo의 포인터 다운 [INFO_AlphaHitButton(Duo)_21:07:08]
+Duo의 포인터 업 [INFO_AlphaHitButton(Duo)_21:07:09]
+
+BattleRoyale의 포인터 다운 [INFO_AlphaHitButton(BattleRoyale)_21:07:09]
+BattleRoyale의 포인터 업 [INFO_AlphaHitButton(BattleRoyale)_21:07:10]

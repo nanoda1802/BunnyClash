@@ -1,0 +1,4 @@
+{"type":"session_start","time":"20:37:21"}
+{"time":"20:38:06","level":"info","type":"AlphaHit","instance":"Duo","msg":"Duo 클릭됐습니다.","frame":1912}
+{"time":"20:38:06","level":"warn","type":"AlphaHit","instance":"Duo","msg":"Duo 클릭됐습니다.","frame":1912}
+{"time":"20:38:06","level":"error","type":"AlphaHit","instance":"Duo","msg":"Duo 클릭됐습니다.","frame":1912}

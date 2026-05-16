@@ -1,0 +1,16 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="VisualElement" style="flex-grow: 1; align-items: center; flex-direction: column; height: 100%; background-image: url(&quot;project://database/Assets/Textures/check.png?fileID=21300000&amp;guid=e8dd297cfafe14a4688f2b2ec20b1672&amp;type=3#check&quot;); background-repeat: no-repeat no-repeat; -unity-background-scale-mode: scale-and-crop; -unity-slice-type: tiled; -unity-slice-left: 2; -unity-slice-top: 2; -unity-slice-right: 2; -unity-slice-bottom: 2; -unity-slice-scale: 0.5px; -unity-background-image-tint-color: rgb(168, 134, 71); justify-content: center; width: 100%; border-top-left-radius: 0; border-top-right-radius: 0; border-bottom-right-radius: 0; border-bottom-left-radius: 0; align-content: auto;">
+        <ui:VisualElement name="VisualElement" style="flex-grow: 0; width: 95%; height: 10%; align-items: flex-start; flex-direction: row; justify-content: space-between; top: -25px;">
+            <ui:VisualElement name="VisualElement" style="flex-grow: 0; width: 420px; flex-direction: row; justify-content: space-between; height: 100%;">
+                <ui:Image source="project://database/Assets/Textures/bunny_0.png?fileID=21300000&amp;guid=38a27866fa859cd4aa2ab160e64f87d4&amp;type=3#bunny_0" style="flex-basis: auto; width: 100px; aspect-ratio: auto; height: 100px; padding-top: 0%; padding-right: 0%; padding-bottom: 0%; padding-left: 0%;"/>
+                <ui:Label text="Bunny Clash" style="width: 300px; height: 100px; -unity-font-style: normal; -unity-text-align: middle-center; font-size: 50px; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="VisualElement" style="flex-grow: 0; width: 95%; height: 80%; aspect-ratio: auto; flex-shrink: 1; flex-basis: auto; flex-wrap: nowrap; flex-direction: row; transform-origin: center; translate: 0 0; background-image: url(&quot;project://database/Assets/Textures/check.png?fileID=21300000&amp;guid=e8dd297cfafe14a4688f2b2ec20b1672&amp;type=3#check&quot;); background-repeat: no-repeat no-repeat; background-position-x: center; -unity-background-scale-mode: scale-and-crop; display: flex; visibility: visible; bottom: auto; border-top-left-radius: 29px; border-top-right-radius: 29px; border-bottom-right-radius: 29px; border-bottom-left-radius: 29px; justify-content: center;">
+            <ui:VisualElement style="flex-grow: 1; width: 55%;"/>
+            <ui:VisualElement name="VisualElement" style="flex-grow: 1; width: 45%;">
+                <ui:VisualElement style="flex-grow: 1;"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

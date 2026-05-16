@@ -1,0 +1,70 @@
+<21:02:11 기록>
+
+Duo의 포인터 다운 [INFO_AlphaHitButton(Duo)_21:02:15]
+Duo의 포인터 업 [INFO_AlphaHitButton(Duo)_21:02:26]
+Duo의 포인터 다운 [INFO_AlphaHitButton(Duo)_21:03:03]
+Duo의 포인터 업 [INFO_AlphaHitButton(Duo)_21:03:07]
+
+BattleRoyale의 포인터 다운 [INFO_AlphaHitButton(BattleRoyale)_21:03:07]
+BattleRoyale의 포인터 업 [INFO_AlphaHitButton(BattleRoyale)_21:03:09]
+
+BattleItem의 포인터 다운 [INFO_AlphaHitButton(BattleItem)_21:03:09]
+BattleItem의 포인터 업 [INFO_AlphaHitButton(BattleItem)_21:03:10]
+
+Character의 포인터 다운 [INFO_AlphaHitButton(Character)_21:03:11]
+Character의 포인터 업 [INFO_AlphaHitButton(Character)_21:03:11]
+
+Duo의 포인터 다운 [INFO_AlphaHitButton(Duo)_21:03:12]
+Duo의 포인터 업 [INFO_AlphaHitButton(Duo)_21:03:13]
+
+BattleRoyale의 포인터 다운 [INFO_AlphaHitButton(BattleRoyale)_21:03:13]
+BattleRoyale의 포인터 업 [INFO_AlphaHitButton(BattleRoyale)_21:03:14]
+
+Duo의 포인터 다운 [INFO_AlphaHitButton(Duo)_21:03:15]
+Duo의 포인터 업 [INFO_AlphaHitButton(Duo)_21:03:16]
+Duo의 포인터 다운 [INFO_AlphaHitButton(Duo)_21:03:29]
+Duo의 포인터 업 [INFO_AlphaHitButton(Duo)_21:03:31]
+Duo의 포인터 다운 [INFO_AlphaHitButton(Duo)_21:03:32]
+Duo의 포인터 업 [INFO_AlphaHitButton(Duo)_21:03:32]
+Duo의 포인터 다운 [INFO_AlphaHitButton(Duo)_21:03:35]
+Duo의 포인터 업 [INFO_AlphaHitButton(Duo)_21:03:37]
+Duo의 포인터 다운 [INFO_AlphaHitButton(Duo)_21:03:37]
+Duo의 포인터 업 [INFO_AlphaHitButton(Duo)_21:03:37]
+Duo의 포인터 다운 [INFO_AlphaHitButton(Duo)_21:03:45]
+Duo의 포인터 업 [INFO_AlphaHitButton(Duo)_21:03:45]
+Duo의 포인터 다운 [INFO_AlphaHitButton(Duo)_21:03:48]
+Duo의 포인터 업 [INFO_AlphaHitButton(Duo)_21:03:53]
+Duo의 포인터 다운 [INFO_AlphaHitButton(Duo)_21:03:58]
+Duo의 포인터 업 [INFO_AlphaHitButton(Duo)_21:03:59]
+Duo의 포인터 다운 [INFO_AlphaHitButton(Duo)_21:04:02]
+Duo의 포인터 업 [INFO_AlphaHitButton(Duo)_21:04:03]
+
+BattleRoyale의 포인터 다운 [INFO_AlphaHitButton(BattleRoyale)_21:04:04]
+BattleRoyale의 포인터 업 [INFO_AlphaHitButton(BattleRoyale)_21:04:04]
+
+Duo의 포인터 다운 [INFO_AlphaHitButton(Duo)_21:04:04]
+Duo의 포인터 업 [INFO_AlphaHitButton(Duo)_21:04:05]
+Duo의 포인터 다운 [INFO_AlphaHitButton(Duo)_21:04:11]
+Duo의 포인터 업 [INFO_AlphaHitButton(Duo)_21:04:12]
+
+BattleRoyale의 포인터 다운 [INFO_AlphaHitButton(BattleRoyale)_21:04:12]
+BattleRoyale의 포인터 업 [INFO_AlphaHitButton(BattleRoyale)_21:04:13]
+
+Duo의 포인터 다운 [INFO_AlphaHitButton(Duo)_21:04:13]
+Duo의 포인터 업 [INFO_AlphaHitButton(Duo)_21:04:15]
+
+BattleRoyale의 포인터 다운 [INFO_AlphaHitButton(BattleRoyale)_21:04:15]
+BattleRoyale의 포인터 업 [INFO_AlphaHitButton(BattleRoyale)_21:04:15]
+
+Duo의 포인터 다운 [INFO_AlphaHitButton(Duo)_21:04:15]
+Duo의 포인터 업 [INFO_AlphaHitButton(Duo)_21:04:16]
+Duo의 포인터 다운 [INFO_AlphaHitButton(Duo)_21:04:17]
+Duo의 포인터 업 [INFO_AlphaHitButton(Duo)_21:04:17]
+Duo의 포인터 다운 [INFO_AlphaHitButton(Duo)_21:04:18]
+Duo의 포인터 업 [INFO_AlphaHitButton(Duo)_21:04:18]
+Duo의 포인터 다운 [INFO_AlphaHitButton(Duo)_21:04:19]
+Duo의 포인터 업 [INFO_AlphaHitButton(Duo)_21:04:19]
+Duo의 포인터 다운 [INFO_AlphaHitButton(Duo)_21:04:19]
+Duo의 포인터 업 [INFO_AlphaHitButton(Duo)_21:04:21]
+Duo의 포인터 다운 [INFO_AlphaHitButton(Duo)_21:04:22]
+Duo의 포인터 업 [INFO_AlphaHitButton(Duo)_21:04:23]

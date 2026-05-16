@@ -1,0 +1,19 @@
+{"type":"session_start","time":"21:54:38"}
+{"time":"21:54:39","level":"info","type":"AlphaHitButton","instance":"Duo","msg":"Duo의 포인터 다운","frame":45}
+{"time":"21:54:40","level":"info","type":"AlphaHitButton","instance":"Duo","msg":"Duo의 포인터 업","frame":117}
+{"time":"21:54:40","level":"info","type":"AlphaHitButton","instance":"BattleRoyale","msg":"BattleRoyale의 포인터 다운","frame":159}
+{"time":"21:54:41","level":"info","type":"AlphaHitButton","instance":"BattleRoyale","msg":"BattleRoyale의 포인터 업","frame":230}
+{"time":"21:54:42","level":"info","type":"AlphaHitButton","instance":"BattleItem","msg":"BattleItem의 포인터 다운","frame":287}
+{"time":"21:54:42","level":"info","type":"AlphaHitButton","instance":"BattleItem","msg":"BattleItem의 포인터 업","frame":345}
+{"time":"21:54:42","level":"info","type":"AlphaHitButton","instance":"Character","msg":"Character의 포인터 다운","frame":368}
+{"time":"21:54:43","level":"info","type":"AlphaHitButton","instance":"Character","msg":"Character의 포인터 업","frame":434}
+{"time":"21:54:43","level":"info","type":"AlphaHitButton","instance":"BattleItem","msg":"BattleItem의 포인터 다운","frame":463}
+{"time":"21:54:44","level":"info","type":"AlphaHitButton","instance":"BattleItem","msg":"BattleItem의 포인터 업","frame":544}
+{"time":"21:54:45","level":"info","type":"AlphaHitButton","instance":"BattleRoyale","msg":"BattleRoyale의 포인터 다운","frame":631}
+{"time":"21:54:46","level":"info","type":"AlphaHitButton","instance":"BattleRoyale","msg":"BattleRoyale의 포인터 업","frame":708}
+{"time":"21:54:46","level":"info","type":"AlphaHitButton","instance":"Duo","msg":"Duo의 포인터 다운","frame":781}
+{"time":"21:54:47","level":"info","type":"AlphaHitButton","instance":"Duo","msg":"Duo의 포인터 업","frame":843}
+{"time":"21:54:47","level":"info","type":"AlphaHitButton","instance":"BattleRoyale","msg":"BattleRoyale의 포인터 다운","frame":900}
+{"time":"21:54:48","level":"info","type":"AlphaHitButton","instance":"BattleRoyale","msg":"BattleRoyale의 포인터 업","frame":1008}
+{"time":"21:54:49","level":"info","type":"AlphaHitButton","instance":"Duo","msg":"Duo의 포인터 다운","frame":1047}
+{"time":"21:54:50","level":"info","type":"AlphaHitButton","instance":"Duo","msg":"Duo의 포인터 업","frame":1127}

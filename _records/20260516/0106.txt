@@ -1,0 +1,10 @@
+<01:05:58 기록 [Lobby]>
+
+Duo의 포인터 다운 [ERROR_UpDownButton(Duo)_01:06:03]
+Duo의 포인터 업, 최상단 오브젝트? [ERROR_UpDownButton(Duo)_01:06:03]
+
+BattleRoyale의 포인터 다운 [ERROR_UpDownButton(BattleRoyale)_01:06:05]
+BattleRoyale의 포인터 업, 최상단 오브젝트? BattleRoyale [ERROR_UpDownButton(BattleRoyale)_01:06:06]
+
+BattleItem의 포인터 다운 [ERROR_UpDownButton(BattleItem)_01:06:07]
+BattleItem의 포인터 업, 최상단 오브젝트? [ERROR_UpDownButton(BattleItem)_01:06:08]

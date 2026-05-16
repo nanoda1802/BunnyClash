@@ -1,0 +1,7 @@
+{"type":"session_start","time":"01:05:58","categories":"Lobby"}
+{"time":"01:06:03","level":"error","type":"UpDownButton","instance":"Duo","msg":"Duo의 포인터 다운","frame":77}
+{"time":"01:06:03","level":"error","type":"UpDownButton","instance":"Duo","msg":"Duo의 포인터 업, 최상단 오브젝트?","frame":132}
+{"time":"01:06:05","level":"error","type":"UpDownButton","instance":"BattleRoyale","msg":"BattleRoyale의 포인터 다운","frame":262}
+{"time":"01:06:06","level":"error","type":"UpDownButton","instance":"BattleRoyale","msg":"BattleRoyale의 포인터 업, 최상단 오브젝트? BattleRoyale","frame":267}
+{"time":"01:06:07","level":"error","type":"UpDownButton","instance":"BattleItem","msg":"BattleItem의 포인터 다운","frame":377}
+{"time":"01:06:08","level":"error","type":"UpDownButton","instance":"BattleItem","msg":"BattleItem의 포인터 업, 최상단 오브젝트?","frame":437}

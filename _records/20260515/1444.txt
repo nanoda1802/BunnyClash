@@ -1,0 +1,31 @@
+<14:44:12 기록>
+
+Duo 클릭됐습니다. [INFO_AlphaHit(Duo)_14:44:32]
+Duo 클릭됐습니다. [WARN_AlphaHit(Duo)_14:44:32]
+Duo 클릭됐습니다. [ERROR_AlphaHit(Duo)_14:44:32]
+
+BattleItem 클릭됐습니다. [INFO_AlphaHit(BattleItem)_14:44:34]
+BattleItem 클릭됐습니다. [WARN_AlphaHit(BattleItem)_14:44:34]
+BattleItem 클릭됐습니다. [ERROR_AlphaHit(BattleItem)_14:44:34]
+
+Character 클릭됐습니다. [INFO_AlphaHit(Character)_14:44:35]
+Character 클릭됐습니다. [WARN_AlphaHit(Character)_14:44:35]
+Character 클릭됐습니다. [ERROR_AlphaHit(Character)_14:44:35]
+Character 클릭됐습니다. [INFO_AlphaHit(Character)_14:44:36]
+Character 클릭됐습니다. [WARN_AlphaHit(Character)_14:44:36]
+Character 클릭됐습니다. [ERROR_AlphaHit(Character)_14:44:36]
+
+BattleRoyale 클릭됐습니다. [INFO_AlphaHit(BattleRoyale)_14:44:36]
+BattleRoyale 클릭됐습니다. [WARN_AlphaHit(BattleRoyale)_14:44:36]
+BattleRoyale 클릭됐습니다. [ERROR_AlphaHit(BattleRoyale)_14:44:36]
+
+Duo 클릭됐습니다. [INFO_AlphaHit(Duo)_14:44:37]
+Duo 클릭됐습니다. [WARN_AlphaHit(Duo)_14:44:37]
+Duo 클릭됐습니다. [ERROR_AlphaHit(Duo)_14:44:37]
+Duo 클릭됐습니다. [INFO_AlphaHit(Duo)_14:44:38]
+Duo 클릭됐습니다. [WARN_AlphaHit(Duo)_14:44:38]
+Duo 클릭됐습니다. [ERROR_AlphaHit(Duo)_14:44:38]
+
+BattleItem 클릭됐습니다. [INFO_AlphaHit(BattleItem)_14:44:39]
+BattleItem 클릭됐습니다. [WARN_AlphaHit(BattleItem)_14:44:39]
+BattleItem 클릭됐습니다. [ERROR_AlphaHit(BattleItem)_14:44:39]

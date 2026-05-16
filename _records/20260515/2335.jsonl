@@ -1,0 +1,17 @@
+{"type":"session_start","time":"23:34:54","categories":"-1"}
+{"time":"23:35:02","level":"info","type":"AlphaHitButton","instance":"Duo","msg":"Duo의 포인터 다운","frame":365}
+{"time":"23:35:04","level":"info","type":"AlphaHitButton","instance":"Duo","msg":"Duo의 포인터 업","frame":486}
+{"time":"23:35:05","level":"info","type":"AlphaHitButton","instance":"Duo","msg":"Duo의 포인터 다운","frame":548}
+{"time":"23:35:06","level":"info","type":"AlphaHitButton","instance":"Duo","msg":"Duo의 포인터 업","frame":629}
+{"time":"23:35:08","level":"info","type":"AlphaHitButton","instance":"BattleRoyale","msg":"BattleRoyale의 포인터 다운","frame":758}
+{"time":"23:35:09","level":"info","type":"AlphaHitButton","instance":"BattleRoyale","msg":"BattleRoyale의 포인터 업","frame":826}
+{"time":"23:35:10","level":"info","type":"AlphaHitButton","instance":"BattleItem","msg":"BattleItem의 포인터 다운","frame":861}
+{"time":"23:35:10","level":"info","type":"AlphaHitButton","instance":"BattleItem","msg":"BattleItem의 포인터 업","frame":910}
+{"time":"23:35:11","level":"info","type":"AlphaHitButton","instance":"Character","msg":"Character의 포인터 다운","frame":952}
+{"time":"23:35:12","level":"info","type":"AlphaHitButton","instance":"Character","msg":"Character의 포인터 업","frame":1034}
+{"time":"23:35:13","level":"info","type":"AlphaHitButton","instance":"BattleItem","msg":"BattleItem의 포인터 다운","frame":1078}
+{"time":"23:35:14","level":"info","type":"AlphaHitButton","instance":"BattleItem","msg":"BattleItem의 포인터 업","frame":1136}
+{"time":"23:35:14","level":"info","type":"AlphaHitButton","instance":"BattleRoyale","msg":"BattleRoyale의 포인터 다운","frame":1173}
+{"time":"23:35:15","level":"info","type":"AlphaHitButton","instance":"BattleRoyale","msg":"BattleRoyale의 포인터 업","frame":1224}
+{"time":"23:35:16","level":"info","type":"AlphaHitButton","instance":"BattleItem","msg":"BattleItem의 포인터 다운","frame":1250}
+{"time":"23:35:16","level":"info","type":"AlphaHitButton","instance":"BattleItem","msg":"BattleItem의 포인터 업","frame":1308}
