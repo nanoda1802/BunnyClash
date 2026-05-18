@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 3372368283246988857}
   - component: {fileID: 4610110463007139419}
   m_Layer: 5
-  m_Name: Image
+  m_Name: Img_EarDeco
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -158,6 +158,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4383311424120793932}
+  - component: {fileID: 7359105661950854160}
   - component: {fileID: 1500076621436874645}
   - component: {fileID: 6189494021554285119}
   - component: {fileID: 2408571039913244225}
@@ -187,6 +188,23 @@ RectTransform:
   m_AnchoredPosition: {x: -25, y: 0}
   m_SizeDelta: {x: 0, y: -50}
   m_Pivot: {x: 1, y: 0.5}
+--- !u!114 &7359105661950854160
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3517944685960714125}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ff4749b96c60784290bba42e9aaea24, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UI.Button
+  settings:
+    PerformType: 0
+    ShouldAlphaHit: 0
+    AlphaHitThreshold: 0.05
+    TintColor: {r: 0.7, g: 0.7, b: 0.7, a: 1}
 --- !u!222 &1500076621436874645
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -377,7 +395,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
   m_Color: {r: 0.9924528, g: 0.965482, b: 0.9044428, a: 1}
-  m_RaycastTarget: 0
+  m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
